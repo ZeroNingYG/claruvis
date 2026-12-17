@@ -41,6 +41,10 @@ DOMAIN-SUFFIX,b1.handoumedia.top
 DOMAIN-SUFFIX,b2.handoumedia.top
 # 憨豆Emby
 
+DOMAIN-SUFFIX,ch.feiyue.lol
+DOMAIN-SUFFIX,fych.feiyue.lol:443
+# 飞跃彩虹
+
 DOMAIN-SUFFIX,cf.cinetrail.live
 DOMAIN-SUFFIX,cf.aixj.de
 # 影迹
